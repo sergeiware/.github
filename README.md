@@ -1,12 +1,8 @@
 # .github
 
-Account-wide default community health files for `sergeiwallace` repositories that don't ship
-their own local override (GitHub falls back to these — `PULL_REQUEST_TEMPLATE.md` here becomes
-every consumer repo's default PR template).
+Organization-wide default community health files and profile README for `sergeiware` repositories.
 
-- `PULL_REQUEST_TEMPLATE.md` — default PR template; its opening comment also documents the PR title
-  convention (`type(optional-scope): concise summary`). Source of truth:
-  `ai-harness/docs/templates/github-account-pull-request-template.md`.
+- `profile/README.md`: organization overview shown on [github.com/sergeiware](https://github.com/sergeiware).
+- `PULL_REQUEST_TEMPLATE.md`: default PR template for repositories without a local override; its opening comment documents the PR title convention (`type(optional-scope): concise summary`).
 
-This repo must stay public — GitHub does not support a private repo as a default-community-health
--file source, even for repos it applies to that are themselves private.
+This repository must stay public because GitHub only loads default community health files and public organization profile READMEs from a public `.github` repository.
